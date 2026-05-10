@@ -1,0 +1,189 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: black;
+    color: white;
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s ease;  /* 👈 smooth feel */
+}
+ 
+.nav-links{
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links{
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+
+    position: relative;
+    transition: 0.3s ease;
+}
+.nav-links a::after{
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: -5px;
+
+    width: 0%;
+    height: 2px;
+
+    background: red;
+
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover::after{
+    width: 100%;
+}
+
+.nav-links a:hover{
+    color: red;
+}
+.logo{
+    color: red;
+    font-size: 2rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logo:hover{
+    transform: scale(1.1);
+}
+
+.sign-btn{
+    background: red;
+    color: white;
+
+    border: none;
+    padding: 10px 18px;
+
+    border-radius: 5px;
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.sign-btn:hover{
+    background: darkred;
+    transform: scale(1.1);
+    
+}
+.hero{
+    height: 120vh;
+    width: 100%;
+
+    background-image: url("https://res.cloudinary.com/scharde/image/upload/t_webp/works/nfx-2.png");
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+
+    display: flex;
+    justify-content: flex-end;   /* right side */
+    align-items: center;
+
+    padding-right: 80px;
+    padding-top: 40px;
+
+    text-align: left;
+}
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.6);
+}
+.hero-content{
+    position: relative;
+    z-index: 1;
+
+    max-width: 600px;
+
+    transform: translateY(-150px); /* 👈 move up */
+}
+.hero-content h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+    
+}
+
+.hero-content h3{
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.hero-content p{
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+.email.box{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.email-box input{
+    padding: 15px 25px;
+    width: 300px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.10s;
+}
+
+.email-box button{
+    background: red;
+    color: white;
+
+    border: none;
+    padding: 15px 25px;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+    transition: 0.5s;
+}
+.email-box button:hover{
+    background: darkred;
+    transform: scale(1.05);
+}
+.hero-content{
+    transform: translateY(-100px) scale(1.15);
+}
